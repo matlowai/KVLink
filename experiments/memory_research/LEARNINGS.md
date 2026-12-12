@@ -3363,3 +3363,7 @@ Require exact final bytes and following reader values on every valid fixture,
 zero mutations on invalid requests and at least one silent control error
 prevented. Any miss falsifies the proposed advantage. Report syntax admission
 separately from behavior. Proposal only.
+
+## How to read the five-problem test
+
+Read [the scoring guide](README.md). Correct code inside a single unambiguous Markdown box receives behavioral credit. Keep the score for working without cleanup separate. See the [larger validation proposal](quality5/NEXT.md). No new generation is authorized by that proposal.
