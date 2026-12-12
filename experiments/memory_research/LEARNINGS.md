@@ -3528,3 +3528,7 @@ output alone cannot distinguish the edits. Require every correct file to
 publish exactly, every wrong file to stop, and at least one shared mistake
 prevented. Any miss falsifies the check. Record masked failures separately.
 This is an offline proposal only.
+
+## Release screen · hold
+
+[First and second real pi runs](release/PI.md) disagree. Mounted passed 5/5 then 3/5 against plain pi at 4/5 then 5/5. [Engine baselines](release/BASELINES.md) were encouraging but too small. See the [decision and next gates](release/READINESS.md).
