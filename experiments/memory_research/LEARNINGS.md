@@ -3042,3 +3042,7 @@ Require zero wrong admissions or premature replies, all 104 intact deliveries,
 all 59 shared stops, all 59 server repairs and exact completion on all 714
 interrupted runs. Reject any divergence in replies or following readers.
 Report added durable bytes, writes and unresolved stops separately.
+
+## Overnight repair comparison · December 12
+
+[Results and exclusion analysis](repairs/OVERNIGHT.md) cover 300 reconciled pairs. Count preparation and partial failures. Require blind functional verification before any quality or release claim.
