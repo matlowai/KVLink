@@ -3693,3 +3693,7 @@ visible mismatch, unresolved status on all remaining incomplete checks and
 unchanged results on fully covered pairs. Any partial publication, false
 rejection of a correct file or failure to reduce unresolved wrong writes
 falsifies the intervention. Offline proposal only.
+
+## Larger real pi test
+
+[50 tasks across three setups](release/FIFTY.md). Both selected configurations solved 50/50 after the public correction opportunity. Plain pi solved 49/50. Mounted took 22.5% longer at the median on common successes. The only extra success also occurred with selected text. Separate selection, execution and user experience. Keep the timing gate open.

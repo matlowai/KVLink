@@ -20,3 +20,7 @@ Package and test sources matched the research branch at the time of the checks. 
 2. Require at least 80 percent verified completion on the new screen, no fewer successes than plain pi and median time on common successes within 10 percent. Investigate every mounted-only regression and every integrity or transport failure. This is a practical screen, not a statistical proof of equal quality.
 3. Require an actual release candidate with reproducible installation, user-visible evidence of composition, restart and stale-revision protection, isolation before any sharing claim and a trustworthy fallback. Repeat pinned repository and long-context regression suites on that candidate. Keep speculative research separate.
 4. Once the quality gate is met, complete the visual Studio walkthrough with a new project and verify real changes, recovery and reload. Only then prepare a research-preview post. External publication needs its own decision.
+
+## Fifty-task follow-up
+
+[The larger comparison](FIFTY.md) passed the quality requirement on short repairs. It failed the time gate by a wide enough margin to keep the release on hold. Keep the previous five-task sensitivity failure visible. A separate usability assessment may now proceed.
