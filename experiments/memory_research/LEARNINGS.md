@@ -3279,3 +3279,7 @@ Reject any stale delivery, duplicate effect, accepted mixed substitution or
 rollback regression. Require 104 exact acknowledgements and suffix replays,
 all pending gates retained and measured extra bytes and writes. Proposal
 only, blocked on study31 verification.
+
+## Five functional coding checks
+
+[Results, questions and worked examples](quality5/REVIEW.md). One greedy attempt each. Mounted passed all five, stock four and custom text three under the frozen judge. A separate judge check raised custom text to four. The stock scheduling function reversed an ID tie. Keep judge rejections, formatting and behavior distinct.
