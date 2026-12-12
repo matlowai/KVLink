@@ -3046,3 +3046,7 @@ Report added durable bytes, writes and unresolved stops separately.
 ## Overnight repair comparison · December 12
 
 [Results and exclusion analysis](repairs/OVERNIGHT.md) cover 300 reconciled pairs. Count preparation and partial failures. Require blind functional verification before any quality or release claim.
+
+## Stock Flare alignment check
+
+[Official v0.7.4 subset](repairs/STOCK_074.md). Stock text, custom text and custom KV produced 4, 7 and 10 strict parses out of 12. Inserting only an unambiguous missing file line moved those counts to 8, 8 and 10. Reference matches were 2, 1 and 1 under strict scoring. Treat protocol sensitivity and runtime differences separately. No functional benchmark claim.
